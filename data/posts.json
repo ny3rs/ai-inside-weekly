@@ -1,6 +1,49 @@
 {
   "posts": [
     {
+      "date": "2026-11-23",
+      "subject": "Weekly: AI Inside Organizations — Headlines & Signals",
+      "intro": "A concise weekly on how companies use AI behind the scenes: governance, workflows, and measurable value.",
+      "items": [
+        {
+          "headline": "Nvidia reinstates Jensen Huang as chief executive",
+          "summary": "Startling reversal of board’s position on disgraced co-founder sends AI giant’s share price soaring",
+          "url": "https://www.ft.com/content/08914b05-bbfa-478d-b38a-549acfc1aae6?syn-25a6b1a6=1"
+        },
+        {
+          "headline": "Critical Cisco remote code execution bug under attack",
+          "summary": "CISA, F6 sound the alarm after PoC exploit made public",
+          "url": "https://www.theregister.com/security/2026/11/23/critical-cisco-remote-code-execution-bug-under-attack/5311722"
+        },
+        {
+          "headline": "Russia poised to put nuclear weapon in space within 60 days, Germany warns",
+          "summary": "Berlin is ‘taking seriously’ intelligence reports shared by western allies that Moscow could deploy ‘Sputnik-S’ armed satellite as soon as next month",
+          "url": "https://www.ft.com/content/dd00f616-1fef-4a26-a5f9-2b1bf83cc489?syn-25a6b1a6=1"
+        },
+        {
+          "headline": "Nasdaq jumps 7% as Nvidia shares soar",
+          "summary": "Chip giant up 33% after Huang reinstated while S&P gains 4.3%",
+          "url": "https://www.ft.com/content/0f5a7285-fbf1-4120-86df-c9cca29644fc?syn-25a6b1a6=1"
+        },
+        {
+          "headline": "Huang is back because he left Nvidia no choice",
+          "summary": "Nvidia took Huang back because his failures left the company with no other options",
+          "url": "https://www.ft.com/content/611430d0-9aec-4e5e-95d7-615e86f692ce?syn-25a6b1a6=1"
+        },
+        {
+          "headline": "Bulgaria evicts cyber snoops who lurked inside government networks for 5 years",
+          "summary": "Minister says intruders downloaded more than 130 GB of data as political churn left security neglected",
+          "url": "https://www.theregister.com/security/2026/11/23/bulgaria-evicts-cyber-snoops-who-lurked-inside-government-networks-for-5-years/5311629"
+        }
+      ],
+      "metrics": [
+        "Track org-level KPIs: time-to-resolution (IT), content cycle time, policy exceptions, % tasks automated.",
+        "Adoption metric: % of target roles using approved AI tools weekly (active users / eligible users).",
+        "Risk metric: # of shadow-AI incidents per week and mean time to containment."
+      ],
+      "takeaway": "Focus on 2–3 processes where AI can remove toil quickly. Pair enablement with clear guardrails to convert usage into impact."
+    },
+    {
       "date": "2026-11-16",
       "subject": "Weekly: AI Inside Organizations — Headlines & Signals",
       "intro": "A concise weekly on how companies use AI behind the scenes: governance, workflows, and measurable value.",
