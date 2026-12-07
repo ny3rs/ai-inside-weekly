@@ -1,6 +1,49 @@
 {
   "posts": [
     {
+      "date": "2026-12-07",
+      "subject": "Weekly: AI Inside Organizations — Headlines & Signals",
+      "intro": "A concise weekly on how companies use AI behind the scenes: governance, workflows, and measurable value.",
+      "items": [
+        {
+          "headline": " This 20-foot drone fells trees and flies them out of the woods — but the AI that makes the business work hasn't left the test field yet ",
+          "summary": "Sweden's four biggest forest companies are investing SEK 20 million to determine whether a 200-kg-lift drone can replace 20-ton thinning machines.",
+          "url": "https://www.techradar.com/pro/this-20-foot-drone-fells-trees-and-flies-them-out-of-the-woods-but-the-ai-that-makes-the-business-work-hasnt-left-the-test-field-yet"
+        },
+        {
+          "headline": "Google pays $75K bounty for executing code in feedback forms",
+          "summary": "Better to cough up a hefty bounty than deal with the fallout from an exploited flaw",
+          "url": "https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091"
+        },
+        {
+          "headline": "OpenText offloads Webroot, Carbonite and Zix to private equity-backed Securonix",
+          "summary": "Canadian software giant offloads cybersecurity biz for $400M in cash and an IOU",
+          "url": "https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073"
+        },
+        {
+          "headline": "Max-severity TeamViewer bug chain gives attackers RCE: patch now",
+          "summary": "Race to patch before attackers develop exploits is on",
+          "url": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077"
+        },
+        {
+          "headline": " I tried the viral ChatGPT selfie prompt that’s taken Reddit by storm ",
+          "summary": "A viral ChatGPT prompt is encouraging people to ask their AI to take a selfie, so I decided to try it myself — and the results weren't quite what I was expecting.",
+          "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/i-tried-the-viral-chatgpt-selfie-prompt-thats-taken-reddit-by-storm-and-finally-put-a-face-to-the-ai-ive-been-talking-to-for-years"
+        },
+        {
+          "headline": "Microsoft adds aging Windows connectivity drivers to the retirement queue",
+          "summary": "FireWire joins legacy USB controller software on deprecated list, without disabling existing devices",
+          "url": "https://www.theregister.com/personal-tech/2026/12/07/microsoft-adds-aging-windows-connectivity-drivers-to-the-retirement-queue/5314961"
+        }
+      ],
+      "metrics": [
+        "Track org-level KPIs: time-to-resolution (IT), content cycle time, policy exceptions, % tasks automated.",
+        "Adoption metric: % of target roles using approved AI tools weekly (active users / eligible users).",
+        "Risk metric: # of shadow-AI incidents per week and mean time to containment."
+      ],
+      "takeaway": "Focus on 2–3 processes where AI can remove toil quickly. Pair enablement with clear guardrails to convert usage into impact."
+    },
+    {
       "date": "2026-11-30",
       "subject": "Weekly: AI Inside Organizations — Headlines & Signals",
       "intro": "A concise weekly on how companies use AI behind the scenes: governance, workflows, and measurable value.",
