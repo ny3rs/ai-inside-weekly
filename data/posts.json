@@ -1,6 +1,49 @@
 {
   "posts": [
     {
+      "date": "2026-12-15",
+      "subject": "Weekly: AI Inside Organizations — Headlines & Signals",
+      "intro": "A concise weekly on how companies use AI behind the scenes: governance, workflows, and measurable value.",
+      "items": [
+        {
+          "headline": " SpaceX's $50 billion Arizona AI data center clears its first hurdle, but the 6GW power question is still wide open ",
+          "summary": "Zero industrial water, lower bills, $3.6 billion in free grid upgrades: SpaceX's Arizona promises pass their first test, and Arizona wants them in writing.",
+          "url": "https://www.techradar.com/pro/spacexs-usd50-billion-arizona-ai-data-center-clears-its-first-hurdle-but-the-6gw-power-question-is-still-wide-open"
+        },
+        {
+          "headline": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
+          "summary": "We'll stream your screen to our AI model and operate your computer for you",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574"
+        },
+        {
+          "headline": "AFRINIC exits receivership as court finds election results stand",
+          "summary": "Regional internet registry still faces 40 unresolved court cases",
+          "url": "https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562"
+        },
+        {
+          "headline": "Oracle says it completed OpenAI project early, boosting investor outlook",
+          "summary": "Database group reports better than expected revenue in the latest quarter",
+          "url": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1"
+        },
+        {
+          "headline": "Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors",
+          "summary": "Zuckercorp takes a page from Anthropic as it struggles to catch up",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523"
+        },
+        {
+          "headline": "FirstFT: European leaders and Vladimir Putin trade barbs at G20",
+          "summary": "Also in today’s newsletter: Japan’s Sanae Takaichi pushes through food tax cut and key Nvidia China partner cuts financing for chip purchases",
+          "url": "https://www.ft.com/content/19ee0877-5519-4e18-8754-fd62da70e088?syn-25a6b1a6=1"
+        }
+      ],
+      "metrics": [
+        "Track org-level KPIs: time-to-resolution (IT), content cycle time, policy exceptions, % tasks automated.",
+        "Adoption metric: % of target roles using approved AI tools weekly (active users / eligible users).",
+        "Risk metric: # of shadow-AI incidents per week and mean time to containment."
+      ],
+      "takeaway": "Focus on 2–3 processes where AI can remove toil quickly. Pair enablement with clear guardrails to convert usage into impact."
+    },
+    {
       "date": "2026-12-07",
       "subject": "Weekly: AI Inside Organizations — Headlines & Signals",
       "intro": "A concise weekly on how companies use AI behind the scenes: governance, workflows, and measurable value.",
