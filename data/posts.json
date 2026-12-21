@@ -1,6 +1,49 @@
 {
   "posts": [
     {
+      "date": "2026-12-21",
+      "subject": "Weekly: AI Inside Organizations — Headlines & Signals",
+      "intro": "A concise weekly on how companies use AI behind the scenes: governance, workflows, and measurable value.",
+      "items": [
+        {
+          "headline": "Why longer lifecycles, not bigger budgets, are the answer to rising infrastructure hardware costs",
+          "summary": "SPONSORED FEATURE: The era of all-in-one suites and ‘cloud-first’ mandates is passing.…",
+          "url": "https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236"
+        },
+        {
+          "headline": "Failed December update install? Microsoft suggests the nuclear option: reinstall Windows",
+          "summary": "The last resort if all else fails to cure your 99% hang. Sounds familiar...",
+          "url": "https://www.theregister.com/os-platforms/2026/12/21/failed-december-update-install-microsoft-suggests-the-nuclear-option-reinstall-windows/5317933"
+        },
+        {
+          "headline": "Royal College of Surgeons scrubs IT systems after cyberattack",
+          "summary": "Trainee doctors face weeks without access to training records as assessments are postponed",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/21/royal-college-of-surgeons-scrubs-it-systems-after-cyberattack/5317923"
+        },
+        {
+          "headline": "The woeful role of AI in Britain’s 10-year plan",
+          "summary": "Andy Burnham may have changed his mind about its importance, but he hasn’t gone far enough",
+          "url": "https://www.ft.com/content/1f60edc8-3a9b-4632-b3f2-bb8ad04c146f"
+        },
+        {
+          "headline": "Eurostar passengers taken for a ride in pre-Christmas data breach",
+          "summary": "Rail operator warns customer and booking details may have been exposed in third-party software compromise",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895"
+        },
+        {
+          "headline": " ChatGPT just gave one user an unexpected $850 Christmas present ",
+          "summary": "ChatGPT users are sharing stories of their AI assistants proactively recovering lost money, spotting missed opportunities, and delivering some unexpected Christmas cheer.",
+          "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/id-already-written-that-money-off-chatgpt-just-got-one-user-an-unexpected-usd850-christmas-present-and-theyre-not-the-only-one"
+        }
+      ],
+      "metrics": [
+        "Track org-level KPIs: time-to-resolution (IT), content cycle time, policy exceptions, % tasks automated.",
+        "Adoption metric: % of target roles using approved AI tools weekly (active users / eligible users).",
+        "Risk metric: # of shadow-AI incidents per week and mean time to containment."
+      ],
+      "takeaway": "Focus on 2–3 processes where AI can remove toil quickly. Pair enablement with clear guardrails to convert usage into impact."
+    },
+    {
       "date": "2026-12-15",
       "subject": "Weekly: AI Inside Organizations — Headlines & Signals",
       "intro": "A concise weekly on how companies use AI behind the scenes: governance, workflows, and measurable value.",
